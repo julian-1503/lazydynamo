@@ -1,6 +1,6 @@
 module github.com/TheChessDev/lazydynamo
 
-go 1.23.2
+go 1.25.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.32.3
@@ -10,7 +10,7 @@ require (
 	github.com/charmbracelet/bubbletea v1.1.2
 	github.com/charmbracelet/glamour v0.8.0
 	github.com/charmbracelet/lipgloss v0.13.1
-	golang.org/x/term v0.25.0
+	golang.org/x/term v0.43.0
 )
 
 require (
@@ -49,8 +49,8 @@ require (
 	github.com/sahilm/fuzzy v0.1.1 // indirect
 	github.com/yuin/goldmark v1.7.4 // indirect
 	github.com/yuin/goldmark-emoji v1.0.3 // indirect
-	golang.org/x/net v0.27.0 // indirect
-	golang.org/x/sync v0.8.0 // indirect
-	golang.org/x/sys v0.26.0 // indirect
-	golang.org/x/text v0.16.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/sync v0.20.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 )
